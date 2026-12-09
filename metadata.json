@@ -1,0 +1,6 @@
+{
+  "name": "Perimeter Fortress 3D — Castle Escape",
+  "description": "A 3D Castle Escape mathematics adventure game based on Grade 10 Perimeter & Circle Geometry, featuring 3-minute timed chamber locks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
